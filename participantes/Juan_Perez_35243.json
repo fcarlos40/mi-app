@@ -1,0 +1,13 @@
+{
+    "nombre": "Juan Perez",
+    "boleto": "35243",
+    "email": "fcarlosalberto189@gmail.com",
+    "telefono": "+5493525615211",
+    "direccion": "Av Juan B Justo 1345",
+    "ciudad": "Jesus Maria",
+    "localidad": "Jesus Maria",
+    "fecha_registro": "2025-10-03T21:27:57.555655",
+    "estado_pago": "pendiente",
+    "id_pago": "35243",
+    "link_pago": "https://www.mercadopago.com.ar/"
+}
